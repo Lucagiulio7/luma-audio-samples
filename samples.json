@@ -1,0 +1,62 @@
+{
+  "title": "Scienza quotidiana · Perché il cielo è blu?",
+  "text": "Perché il cielo è blu? Sembra una domanda semplice, ma la risposta comincia dalla luce del Sole.\n\nQuella luce contiene molti colori. Quando attraversa l’atmosfera, incontra le molecole dell’aria: queste diffondono il blu più efficacemente del rosso. Il blu viene così sparso in tante direzioni e raggiunge i nostri occhi anche quando guardiamo lontano dal Sole.\n\nAl tramonto, invece, la luce percorre un tratto più lungo nell’atmosfera. Gran parte del blu viene dispersa lungo il cammino, mentre la luce diretta che arriva fino a noi assume toni più caldi. Ecco perché lo stesso cielo può regalarci colori così diversi.",
+  "model": "hexgrad/Kokoro-82M v1.0",
+  "modelLicense": "Apache-2.0",
+  "runtime": "kokoro-onnx 0.6.1 (MIT)",
+  "samples": [
+    {
+      "id": "sara-naturale",
+      "title": "Sara · naturale",
+      "voice": "if_sara",
+      "speed": 1.0,
+      "pause": 0.35,
+      "file": "sara-naturale.mp3",
+      "wav": "sara-naturale.wav",
+      "durationSeconds": 36.0,
+      "sampleRate": 24000,
+      "peak": 0.6605,
+      "rms": 0.1
+    },
+    {
+      "id": "sara-distesa",
+      "title": "Sara · ritmo disteso",
+      "voice": "if_sara",
+      "speed": 0.92,
+      "pause": 0.65,
+      "file": "sara-distesa.mp3",
+      "wav": "sara-distesa.wav",
+      "durationSeconds": 38.3,
+      "sampleRate": 24000,
+      "peak": 0.655,
+      "rms": 0.1
+    },
+    {
+      "id": "nicola-naturale",
+      "title": "Nicola · naturale",
+      "voice": "im_nicola",
+      "speed": 1.0,
+      "pause": 0.35,
+      "file": "nicola-naturale.mp3",
+      "wav": "nicola-naturale.wav",
+      "durationSeconds": 42.1,
+      "sampleRate": 24000,
+      "peak": 0.7293,
+      "rms": 0.1
+    },
+    {
+      "id": "nicola-disteso",
+      "title": "Nicola · ritmo disteso",
+      "voice": "im_nicola",
+      "speed": 0.92,
+      "pause": 0.65,
+      "file": "nicola-disteso.mp3",
+      "wav": "nicola-disteso.wav",
+      "durationSeconds": 44.4,
+      "sampleRate": 24000,
+      "peak": 0.7409,
+      "rms": 0.1
+    }
+  ],
+  "normalization": "RMS -20 dBFS with peak ceiling 0.89"
+}
